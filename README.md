@@ -37,4 +37,4 @@ I also collaborate with [@dr-dolomite](https://github.com/dr-dolomite) on **[Que
 
 ### Contact
 
-Email: [cameronst1@live.com](mailto:cameronst1@live.com). For questions about a specific project, please open an issue on that repository.
+Email: [cam@fenixstar.net](mailto:cam@fenixstar.net). For questions about a specific project, please open an issue on that repository.
