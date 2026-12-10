@@ -12,12 +12,12 @@ IT technician based in Terre Haute, Indiana, with 8+ years of business and resid
 
 | Project | Description | Status | Stars |
 |---|---|---|---|
-| [quectel-rgmii-toolkit](https://github.com/iamromulan/quectel-rgmii-toolkit) | Package feed and deployment tools for Quectel modems' built-in Linux, with automated CI builds | Active, maintained | 298 |
-| [cellular-modem-wiki](https://github.com/iamromulan/cellular-modem-wiki) | Community knowledge base for cellular modems (grew out of [natecarlson](https://github.com/natecarlson)'s Quectel notes) | Update planned | 300 |
-| [QuecDeploy](https://github.com/iamromulan/QuecDeploy) | Quickly install and deploy Quectel software and firmware | Outdated; overhaul planned | 65 |
-| [qfenix](https://github.com/iamromulan/qfenix) | All-in-one utility for Qualcomm modems: flash firmware, read/write NV items, browse EFS (built on Qualcomm's qdl) | Usable; overhaul planned | 52 |
-| [qttyforge](https://github.com/iamromulan/qttyforge) | On-modem daemon that creates usable AT and DIAG serial ports | In development; not ready yet | 5 |
-| [tiny-tailscale](https://github.com/iamromulan/tiny-tailscale) | CI-only fork that builds small static Tailscale binaries for routers and modems | Active; automated builds | 5 |
+| [quectel-rgmii-toolkit](https://github.com/iamromulan/quectel-rgmii-toolkit) | Package feed and deployment tools for Quectel modems' built-in Linux, with automated CI builds | Active, maintained | [![Stars](https://img.shields.io/github/stars/iamromulan/quectel-rgmii-toolkit?style=flat-square&label=%E2%98%85&color=555)](https://github.com/iamromulan/quectel-rgmii-toolkit/stargazers) |
+| [cellular-modem-wiki](https://github.com/iamromulan/cellular-modem-wiki) | Community knowledge base for cellular modems (grew out of [natecarlson](https://github.com/natecarlson)'s Quectel notes) | Update planned | [![Stars](https://img.shields.io/github/stars/iamromulan/cellular-modem-wiki?style=flat-square&label=%E2%98%85&color=555)](https://github.com/iamromulan/cellular-modem-wiki/stargazers) |
+| [QuecDeploy](https://github.com/iamromulan/QuecDeploy) | Quickly install and deploy Quectel software and firmware | Outdated; overhaul planned | [![Stars](https://img.shields.io/github/stars/iamromulan/QuecDeploy?style=flat-square&label=%E2%98%85&color=555)](https://github.com/iamromulan/QuecDeploy/stargazers) |
+| [qfenix](https://github.com/iamromulan/qfenix) | All-in-one utility for Qualcomm modems: flash firmware, read/write NV items, browse EFS (built on Qualcomm's qdl) | Usable; overhaul planned | [![Stars](https://img.shields.io/github/stars/iamromulan/qfenix?style=flat-square&label=%E2%98%85&color=555)](https://github.com/iamromulan/qfenix/stargazers) |
+| [qttyforge](https://github.com/iamromulan/qttyforge) | On-modem daemon that creates usable AT and DIAG serial ports | In development; not ready yet | [![Stars](https://img.shields.io/github/stars/iamromulan/qttyforge?style=flat-square&label=%E2%98%85&color=555)](https://github.com/iamromulan/qttyforge/stargazers) |
+| [tiny-tailscale](https://github.com/iamromulan/tiny-tailscale) | CI-only fork that builds small static Tailscale binaries for routers and modems | Active; automated builds | [![Stars](https://img.shields.io/github/stars/iamromulan/tiny-tailscale?style=flat-square&label=%E2%98%85&color=555)](https://github.com/iamromulan/tiny-tailscale/stargazers) |
 
 I also collaborate with [@dr-dolomite](https://github.com/dr-dolomite) on **[QuecManager](https://github.com/dr-dolomite/QManager)**, a web dashboard for Quectel modems that installs through the toolkit.
 
